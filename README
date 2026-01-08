@@ -2,7 +2,6 @@
 AI referee chatbot for a Rock–Paper–Scissors–Plus game using Google Agent Development Kit (ADK).
 
 ## State Model
-
 Game state:
 - `round` and `max_rounds` to enforce a best-of-3 game.
 - `user_score` and `bot_score` to track results.
