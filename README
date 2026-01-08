@@ -1,0 +1,25 @@
+# Rock–Paper–Scissors–Plus
+AI referee chatbot for a Rock–Paper–Scissors–Plus game using Google Agent Development Kit (ADK).
+
+## State Model
+
+Game state:
+- `round` and `max_rounds` to enforce a best-of-3 game.
+- `user_score` and `bot_score` to track results.
+- `user_bomb_used` and `bot_bomb_used` to enforce one-time bomb usage.
+
+## Agent tool design
+Google ADK Agent represents the game referee.
+
+Function tools:
+- `validate_move` – validates user input and usage.
+- `resolve_round` – determines the bot’s move and round outcome.
+- `update_game_state` – updates scores, round count, and bomb usage.
+
+## Tradeoffs
+- The game runs in a simple CLI loop instead of a conversational interface.
+- The agent does not actively reason with an LLM during gameplay.
+
+## Future Imporovements:
+- LLM-driven decision making inside the agent loop.
+- Structured JSON responses instead of print statements.
